@@ -1,0 +1,72 @@
+# Career Agent Configuration
+# Copy this to config.yaml and fill in your details
+
+profile:
+  first_name: "Your Name"
+  last_name: "Last Name"
+  email: "you@email.com"
+  phone: "+91-XXXXXXXXXX"
+  city: "Your City"
+  current_title: "Your Title"
+  years_experience: "3"
+  linkedin_url: "https://linkedin.com/in/yourprofile"
+  website: "https://github.com/yourusername"
+
+# LinkedIn Auto-Apply search queries
+search_queries:
+  - "AI Engineer"
+  - "GenAI Engineer"
+  - "LLM Engineer"
+  - "Prompt Engineer"
+
+# Keywords for job relevance filtering
+must_match_keywords:
+  - "ai"
+  - "ml"
+  - "machine learning"
+  - "genai"
+  - "llm"
+  - "nlp"
+  - "prompt"
+  - "python"
+  - "backend"
+  - "rag"
+  - "agent"
+
+skip_keywords:
+  - "devops"
+  - "frontend"
+  - "react"
+  - "angular"
+  - "mechanical"
+  - "civil"
+  - "sales"
+  - "marketing"
+
+# LinkedIn post settings
+posting:
+  enabled: true
+  post_time: "08:30"  # 24hr format
+  hashtags:
+    - "#AIEngineering"
+    - "#GenAI"
+    - "#OpenToWork"
+
+# Job scoring weights (total = 100)
+scoring:
+  title_match: 25
+  skills_match: 25
+  location_fit: 15
+  experience_fit: 15
+  company_size: 10
+  remote_friendly: 10
+
+# Feed scanner settings
+scanner:
+  search_queries:
+    - "hiring AI engineer"
+    - "hiring GenAI engineer"
+    - "hiring LLM engineer"
+    - "hiring prompt engineer"
+    - "hiring ML engineer python"
+  max_scrolls: 8
